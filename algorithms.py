@@ -56,10 +56,10 @@ def total_file_size(node: dict[str, Any], ext: str | None = None) -> int:
     """
     if node["type"] == "file":
         n = node["name"].split('.', 1)
-        if ext == False or n[1] == "ext":
+        if ext is None or n[1] == "ext":
             return node["size"]
         return 0
-    if ext == False:
+    if ext is None:
       total = node["size"]
     else:
         total = 0
