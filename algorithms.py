@@ -55,16 +55,19 @@ def total_file_size(node: dict[str, Any], ext: str | None = None) -> int:
     Target Time Complexity: O(N), where N is the total number of nodes in the tree.
     """
     if node["type"] == "file":
-        n = node["name"].split('.', 1)
-        if ext is None or n[1] == "ext":
+        name = node["name"]
+        if ext is None or (len(ext) <= len(name) and name[-len(ext):] == ext):
             return node["size"]
         return 0
+
     if ext is None:
-      total = node["size"]
+        total = node["size"]
     else:
         total = 0
+
     for child in node["children"]:
         total += total_file_size(child, ext)
+
     return total
 
 
