@@ -29,7 +29,7 @@ Using your personalized `n_fib` and `n_sum` printed by `python benchmark.py`, pr
 4. **`predict_binary_sum_calls_2n`**: Total recursive calls of `binary_sum` if list length doubles from `n_sum` to `2 * n_sum` *(Hint: $2m - 1$ for length $m$)*
 
 <!-- Do NOT rename the keys on the left of '='; replace TODO with exact integers -->
-- `predict_bad_fib_plus2` = 35421
+- `predict_bad_fib_plus2` = 57313
 - `predict_linear_sum_depth_2n` = 257
 - `predict_binary_sum_depth_2n` = 9
 - `predict_binary_sum_calls_2n` = 511
